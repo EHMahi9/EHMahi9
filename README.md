@@ -121,7 +121,8 @@
   <p align="left">
     <a href="https://github.com/EHMahi9" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/ebnul-hasan-mahi/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" /></a>
-    <a href="mailto:vaibongo20@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="30" width="40" /></a>
+    <a href="mailto:ebnulhasanmahi001@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="30" width="40" /></a>
+    <a href="https://www.ebnulhasanmahi.me/assets/documents/resume.pdf">Resume (PDF)</a>
   </p>
 </div>
 
