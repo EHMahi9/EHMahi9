@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128">
+  <defs>
+    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08162E"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="126" rx="16" fill="url(#stripBg)" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Card 1 -->
+  <g transform="translate(24, 18)">
+    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">2026 CONTRIBUTIONS</text>
+    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#F8FAFC">828</text>
+    <rect x="180" y="22" width="22" height="4" rx="2" fill="#34D399"/>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(258, 18)">
+    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">COMMITS (2026)</text>
+    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#38BDF8">784</text>
+    <rect x="180" y="22" width="22" height="4" rx="2" fill="#164BE8"/>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(492, 18)">
+    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">PUBLIC REPOS</text>
+    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFD43B">26</text>
+    <rect x="180" y="22" width="22" height="4" rx="2" fill="#FFD43B"/>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(726, 18)">
+    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">LIVE DEPLOYED APPS</text>
+    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#34D399">12+</text>
+    <rect x="180" y="22" width="22" height="4" rx="2" fill="#34D399"/>
+  </g>
+
+  <!-- Card 5 -->
+  <g transform="translate(960, 18)">
+    <rect width="216" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">ACTIVE SEASON</text>
+    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#FB7185">2027</text>
+    <rect x="176" y="22" width="22" height="4" rx="2" fill="#E53935"/>
+  </g>
+</svg>

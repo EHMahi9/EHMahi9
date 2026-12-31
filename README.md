@@ -1,105 +1,118 @@
-<!-- ========================= -->
-<!--        PROFILE BANNER     -->
-<!-- ========================= -->
+<div align="center">
+  <img src="./banner/github_banner.svg" alt="Ebnul Hasan Mahi — Full-Stack & AI Systems Engineer" width="100%" />
 
-<img src="./banner/github_banner.svg" alt="Ebnul Hasan Mahi" width="100%">
+  <br/><br/>
 
-<br/>
+  <a href="https://www.ebnulhasanmahi.me"><img src="https://img.shields.io/badge/Portfolio-ebnulhasanmahi.me-164BE8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ebnul-hasan-mahi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ebnulhasanmahi001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-E53935?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.ebnulhasanmahi.me/assets/documents/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-08162E?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFD43B" alt="Resume PDF" /></a>
 
-<!-- ========================= -->
-<!--           TITLE           -->
-<!-- ========================= -->
+  <br/><br/>
 
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hi 👋, I'm Ebnul Hasan Mahi</h1></summary>
-    <!-- typing animation -->
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=700&lines=Software+Developer;Tech+Entrepreneur;React.js+%7C+Next.js+%7C+TypeScript;JavaScript+%7C+Python+%7C+Java;Building.+Learning.+Improving.;Football+%E2%80%A2+Code+%E2%80%A2+Creativity" alt="Typing SVG" /></a>
-  </ul>
+  <img src="./assets/stats-2027.svg" alt="2026–2027 Engineering Snapshot: 828 Contributions, 784 Commits, 26 Public Repos, 12+ Live Apps" width="100%" />
 </div>
 
 <br/>
 
-<!-- ========================= -->
-<!--          ABOUT ME         -->
-<!-- ========================= -->
+## About Me
 
-- 👋 Hi, I'm **[@EHMahi9](https://github.com/EHMahi9)** — a software developer who treats every project like a match worth winning.
-- 🖥️ I build interactive, high-performance frontend applications using **React.js, Next.js, and TypeScript**.
-- ⚙️ I work with **JavaScript, Python, Java, and C** for programming, problem solving, and application logic.
-- 🎨 I enjoy crafting **clean interfaces, smooth user experiences, dark-mode designs, and interactive UI animations**.
-- 📚 I'm continuously learning and improving through practical projects — the best way to grow is to build.
-- 🚀 My long-term vision is to grow as a **Software Developer and Tech Entrepreneur**.
-- ⚽ *Més que un club* — code is what I build with, football is what keeps me driven.
+Software Engineering undergraduate at **Daffodil International University** (`CGPA 3.67`) building **production web apps, B2B workflow systems, desktop developer tools, and bilingual AI platforms** — turning messy real-world problems in Bangladesh into fast, reliable software.
+
+- **Shipping today:** Energy intelligence SaaS (**PowerPulse BD v2.0**), healthcare shift scheduling (**DutyRoster**), bilingual clinical RAG (**Dr. Md. Momenul Islam AI**), and local-first academic tooling (**StudyPDF**).
+- **Engineering focus:** Full-stack **TypeScript / Next.js 15 / React 19**, **Python / FastAPI**, **PostgreSQL (Neon / TLS)**, **Tauri / Rust**, security hardening (`scrypt`, CSP, RBAC, rate limiting), and automated verification (`Vitest`, `pytest`).
+- **2027 commitment:** Commit cleanly, ship end-to-end, verify everything live — every single day.
 
 <br/>
 
-<!-- ========================= -->
-<!--     CURRENTLY BUILDING    -->
-<!-- ========================= -->
+## Flagship Systems (Live & Verified)
 
-## 🚀 CURRENTLY BUILDING
+| Project | Stack | What It Actually Solves | Links |
+| :--- | :--- | :--- | :--- |
+| **PowerPulse BD v2.0** | `Next.js 15` `React 19` `Drizzle` `Neon PG` `Google OAuth` | BERC LT-A bill simulator, IPS survival planner (`303 W → 2h 31m`), 100% net-metering ROI across all 64 districts, B2B Solar EPC Proposal Studio (EN/BN PDF + WhatsApp), SREDA SID checklist & coordinate outage radar. | [Live](https://power-pulse-bd.vercel.app) · [Code](https://github.com/EHMahi9/Power-Pulse-Bd) |
+| **Hospital Doctor Duty Roster** | `React` `TypeScript` `FastAPI` `PostgreSQL` `Docker` | Conflict-free monthly hospital shift scheduling with fairness scoring, leave controls, clinic letterhead PDF/Excel exports, and EN/BN WhatsApp digests. | [Live](https://hospital-doctor-duty-roster.vercel.app) · [Code](https://github.com/EHMahi9/hospital-doctor-duty-roster) |
+| **Dr. Md. Momenul Islam AI** | `React` `FastAPI` `PG 16 TLS` `Hybrid RAG` `OpenVoiceV2` | Two-tier bilingual clinical health info platform (Bangla/Banglish/EN) + RBAC surgical study mode (`7,962` chunks), 999 emergency safety gates, and neural tribute voice sidecar. | [Live](https://drmomenul.vercel.app) · [Code](https://github.com/EHMahi9/Dr.-Md.-Momenul-Islam) |
+| **StudyPDF** | `TypeScript` `React` `KaTeX` `PDF Text Layer` | Local-first AI-notes-to-PDF engine featuring a searchable `NotoSansBengali` text layer, hardened KaTeX math rendering, offline document history, and **229 automated tests**. | [Live](https://studypdfbd.vercel.app) · [Code](https://github.com/EHMahi9/StudyPDF) |
+| **HeliosTrack** | `Next.js` `Electron` `Express` `MySQL/TiDB TLS` `Socket.io` | Distributed IoT solar fleet telemetry with live WebSocket power flow synoptics, CSPRNG device keys, strict CORS/TLS, and desktop packaging. | [Live](https://helios-track-distributed-solar-moni.vercel.app) · [Code](https://github.com/EHMahi9/HeliosTrack---Distributed-Solar-Monitoring-System) |
+| **Mahi Launcher** | `Tauri` `Rust` `React` `TypeScript` | Native desktop productivity & AI launcher hardened with strict Tauri CSP, zero raw sidecar token exposure, offline Bengali-ready fonts, and **70 Vitest tests**. | [Code](https://github.com/EHMahi9/Mahi-Launcher) |
+| **Multi-AI Orchestrator** | `Electron` `TypeScript` `React 19` `Node.js` | Desktop multi-model consensus council coordinating parallel critique and synthesis with `PathGuard` isolation and SHA-256 approval gates. | [Code](https://github.com/EHMahi9/Multi-AI-Orchestrator) |
+
+<details>
+<summary><b>More Public Shipped Projects (Web, Platforms & Architecture)</b></summary>
+
+<br/>
+
+| Project | Focus | Links |
+| :--- | :--- | :--- |
+| **KrishiHaat Bangladesh** | Agri-commerce marketplace connecting farms & buyers | [Live](https://krishihaatbangladesh.vercel.app) · [Client](https://github.com/EHMahi9/Krishihaat-Bangladesh-client) · [Server](https://github.com/EHMahi9/Krishihaat-Bangladesh-server) |
+| **Bongo Academy** | Football scout & youth player development platform | [Live](https://bongoacademy.vercel.app) · [Code](https://github.com/EHMahi9/Bongo-Academy-Scout-Development-Platform) |
+| **NoboGhat Bangladesh** | Waterway travel & booking web platform | [Live](https://noboghatbangladesh.vercel.app) · [Code](https://github.com/EHMahi9/NoboGhat-Bangladesh) |
+| **RelayOps** | Webhook gateway architecture — retries, replay & monitoring | [Code](https://github.com/EHMahi9/RelayOps) |
+| **MentorLagbe** | Mentorship matching client & API | [Live](https://mentorlagbe-five.vercel.app) · [Client](https://github.com/EHMahi9/MentorLagbe-Client) · [Server](https://github.com/EHMahi9/MentorLagbe-Server) |
+| **BazarDor** | Market price explorer web app | [Live](https://bazar-dor-ten.vercel.app) · [Code](https://github.com/EHMahi9/Bazar-Dor) |
+| **TimelessHQ** | Modern storefront & team showcase | [Live](https://timelesshq.vercel.app) · [Code](https://github.com/EHMahi9/TimelessHQ) |
+| **FitLog** | Next.js daily workout planner | [Live](https://fit-log-mahi.vercel.app) · [Code](https://github.com/EHMahi9/B14-A6-Fit-Log) |
+
+</details>
+
+<br/>
+
+## Engineering Stack
+
+<div align="center">
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `Python` · `Java` · `Rust` · `SQL` · `C` |
+| **Frontend & Desktop** | `Next.js 15` · `React 19` · `Tailwind CSS v4` · `Tauri` · `Electron` · `Recharts` |
+| **Backend & AI** | `FastAPI` · `Node.js` · `Express` · `Hybrid RAG` · `Drizzle ORM` · `Zod` |
+| **Data & Infra** | `PostgreSQL (Neon / TLS)` · `MySQL (TiDB Cloud)` · `MongoDB` · `Docker` · `Vercel` · `Linux` |
+
+<br/>
+
+[![Core Stack](https://skillicons.dev/icons?i=ts,js,py,java,rust,nextjs,react,tailwind,fastapi,nodejs,postgres,mysql,mongodb,docker,vercel,linux,git,github&perline=9)](https://github.com/EHMahi9)
+
+</div>
+
+<br/>
+
+## Activity & Momentum
+
+<div align="center">
+  <img width="62%" src="https://streak-stats.demolab.com/?user=EHMahi9&background=08162E&stroke=1E3A5F&ring=164BE8&fire=E53935&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&border=1E3A5F" alt="EHMahi9 GitHub Streak" />
+</div>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<br/>
+
+## Beyond the Code — Playing Style
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td width="52%">
 
-**⚛️ Frontend**<br/>
-<sub>React · Next.js · TypeScript</sub>
-
-</td>
-<td align="center" width="25%">
-
-**🧠 Problem Solving**<br/>
-<sub>Algorithms · Fundamentals</sub>
-
-</td>
-<td align="center" width="25%">
-
-**⚽ Football Tech**<br/>
-<sub>Analytics · Scouting Ideas</sub>
+| Engineering | Football Pitch |
+| :--- | :--- |
+| Clean UI & Interaction | Ball Control |
+| Strict TypeScript & Security | Tactical Discipline |
+| Systems & RAG Design | Reading the Game |
+| Product Intuition | Creativity |
+| Daily Commits (2027) | Stamina |
+| Shipping & Testing | Putting It in the Net |
 
 </td>
-<td align="center" width="25%">
+<td width="48%" align="center">
 
-**💡 Entrepreneurship**<br/>
-<sub>Building Useful Products</sub>
-
-</td>
-</tr>
-</table>
-
-<p align="center"><sub>Exploring: AI · Automation · Modern Web · Football Technology</sub></p>
-
-<br/>
-
-<!-- ========================= -->
-<!--      MY PLAYING STYLE     -->
-<!-- ========================= -->
-
-## ⚽ MY PLAYING STYLE
-
-<table>
-<tr>
-<td width="50%">
-
-| Development | Football Analogy |
-|:---|:---|
-| Frontend | Ball Control |
-| TypeScript | Tactical Discipline |
-| Problem Solving | Game Reading |
-| UI/UX | Creativity |
-| Consistency | Stamina |
-| Learning | Training |
-
-</td>
-<td width="50%" align="center">
-
-`TRAIN → PLAY → ANALYZE → IMPROVE`
-
-<br/>
-
-<img src="./assets/football-motion.svg" alt="Football" width="300"/>
+<img src="./assets/football-motion.svg" alt="Football Motion" width="260"/>
 
 <br/>
 
@@ -111,169 +124,12 @@
 
 <br/>
 
-<!-- ========================= -->
-<!--           SOCIALS         -->
-<!-- ========================= -->
-
-## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> FOLLOW ME ON SOCIALS:</b>
-
-<div>
-  <p align="left">
-    <a href="https://github.com/EHMahi9" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="30" width="40" /></a>
-    <a href="https://www.linkedin.com/in/ebnul-hasan-mahi/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" /></a>
-    <a href="mailto:ebnulhasanmahi001@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="30" width="40" /></a>
-    <a href="https://www.ebnulhasanmahi.me/assets/documents/resume.pdf">Resume (PDF)</a>
-  </p>
-</div>
-
-<br/>
-
-<!-- ========================= -->
-<!--         LINKEDIN          -->
-<!-- ========================= -->
-
-## 🔗 LINKEDIN
-
 <div align="center">
-
-<a href="https://www.linkedin.com/in/ebnul-hasan-mahi/" target="_blank">
-<img
-  src="https://img.shields.io/badge/Ebnul%20Hasan%20Mahi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2"
-  alt="LinkedIn Profile"
-  height="35"
-/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/ebnul-hasan-mahi/" target="_blank">
-<img
-  src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-  alt="Connect on LinkedIn"
-/>
-</a>
-
-</div>
-
-<br/>
-
-<!-- ========================= -->
-<!--       TECHNOLOGY STACK    -->
-<!-- ========================= -->
-
-## <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width="35"><b> TECHNOLOGY STACK:</b>
-
-### 💻 Languages:
-[![Languages](https://skillicons.dev/icons?i=javascript,typescript,python,java,c,html,css)](https://github.com/EHMahi9)
-
-### 🎨 Frontend:
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind)](https://github.com/EHMahi9)
-
-### ⚙️ Backend & Runtime:
-[![Backend](https://skillicons.dev/icons?i=nodejs,express)](https://github.com/EHMahi9)
-
-### 🗄️ Database:
-[![Database](https://skillicons.dev/icons?i=mysql,mongodb,postgres)](https://github.com/EHMahi9)
-
-### 🔧 Tools & Technologies:
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux)](https://github.com/EHMahi9)
-
-<br/>
-
-<!-- ========================= -->
-<!--      GITHUB STATISTICS    -->
-<!-- ========================= -->
-
-## <img src="https://media1.giphy.com/media/TJP7EH5i1fB2rKeWbf/giphy.webp" width="30"><b> GITHUB STATISTICS & ANALYSIS:</b>
-
-### ⚽ GitHub Contributions:
-
-<div align="center">
-
-<img src="./assets/football-pitch.svg" alt="Football Pitch" width="100%"/>
-
-</div>
-
-<p align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</p>
-
-<div align="center">
-
-<img src="./assets/football-motion.svg" alt="Football" width="300"/>
-
-</div>
-
-<br/>
-
-### 📈 GitHub Statistics:
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=EHMahi9&show_icons=true&bg_color=0D1117&title_color=2B90FF&text_color=F0F6FC&icon_color=E53935&border_color=1a2855&include_all_commits=true&count_private=true&rank_icon=github" alt="EHMahi9 GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EHMahi9&layout=compact&bg_color=0D1117&title_color=2B90FF&text_color=F0F6FC&icon_color=E53935&border_color=1a2855&langs_count=8" alt="EHMahi9 Top Languages" />
-</div>
-
-<br/>
-
-### 🔥 GitHub Streak:
-
-<div align="center">
-  <img width="60%" src="https://streak-stats.demolab.com/?user=EHMahi9&background=0D1117&stroke=1a2855&ring=2B90FF&fire=E53935&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=2B90FF&sideLabels=58A6FF&dates=8B949E&border=1a2855" alt="EHMahi9 GitHub Streak" />
-</div>
-
-<br/>
-
-### 📊 Contribution Stats:
-
-<div align="center">
-  <img width="49%" src="https://github-contributor-stats.vercel.app/api?username=EHMahi9&limit=5&theme=dark&combine_all_yearly_contributions=true&bg_color=0D1117&title_color=2B90FF&text_color=F0F6FC&border_color=1a2855" alt="EHMahi9 Contributor Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=EHMahi9&show_icons=true&bg_color=0D1117&title_color=2B90FF&text_color=F0F6FC&icon_color=E53935&border_color=1a2855&show=reviews,discussions_started,prs_merged&hide=contribs&rank_icon=percentile" alt="EHMahi9 Activity Stats" />
-</div>
-
-<br/>
-
-<!-- ========================= -->
-<!--     QURANIC REFLECTION    -->
-<!-- ========================= -->
-
-## 🌙 QURANIC REFLECTION
-
-<div align="center">
-
-<img src="./assets/quran-reflection.svg" alt="Surah Ash-Sharh 94:5-6 — For indeed, with hardship comes ease." width="600"/>
-
-</div>
-
-<br/>
-
-<!-- ========================= -->
-<!--       CAREER PITCH        -->
-<!-- ========================= -->
-
-<div align="center">
-
-<img src="./assets/career-pipeline.svg" alt="Code → Build → Learn → Improve → Repeat" width="700"/>
-
-</div>
-
----
-
-<!-- ========================= -->
-<!--       PROFILE VIEWS       -->
-<!-- ========================= -->
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=EHMahi9&label=Profile%20Views&color=2B90FF&style=for-the-badge&labelColor=0D1117" alt="EHMahi9 Profile Views" />
-
-<br/><br/>
-
-### ⚡ Keep Building. Keep Learning. Keep Creating. ⚡
-
+  <img src="./assets/quran-reflection.svg" alt="Surah Ash-Sharh 94:5-6 — For indeed, with hardship comes ease." width="580"/>
+  <br/><br/>
+  <img src="./assets/career-pipeline.svg" alt="Code → Build → Learn → Improve → Repeat" width="680"/>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=EHMahi9&label=Profile%20Views&color=164BE8&style=for-the-badge&labelColor=08162E" alt="EHMahi9 Profile Views" />
+  <br/><br/>
+  <sub><b>Updated January 2027</b> · Built with discipline, faith, and daily commits. <b>Més que un club.</b></sub>
 </div>
