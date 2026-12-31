@@ -18,7 +18,7 @@
 
   <br/><br/>
 
-  <img src="./assets/glitch-terminal.svg" alt="Live Cyberpunk Telemetry Terminal — EHMahi9 Season 2027" width="88%" />
+  <img src="./assets/glitch-terminal.svg" alt="Live Cyberpunk Telemetry Terminal — EHMahi9 Season 2027" width="90%" />
 </div>
 
 <br/>
@@ -27,43 +27,50 @@
 
 <br/>
 
-## About Me
+<!-- FLAGSHIP SYSTEMS HUD + 1-CLICK LINKS -->
+<div align="center">
+  <img src="./assets/projects-showcase.svg" alt="Flagship Systems — PowerPulse BD, DutyRoster, Dr. Md. Momenul Islam AI, StudyPDF, HeliosTrack, Mahi Launcher, Multi-AI Orchestrator" width="100%" />
 
-Software Engineering undergraduate at **Daffodil International University** building **production web apps, B2B workflow systems, desktop developer tools, and bilingual AI platforms** — turning messy real-world problems in Bangladesh into fast, reliable software.
+  <br/><br/>
 
-- **Shipping today:** Energy intelligence SaaS (**PowerPulse BD v2.0**), healthcare shift scheduling (**DutyRoster**), bilingual clinical RAG (**Dr. Md. Momenul Islam AI**), and local-first academic tooling (**StudyPDF**).
-- **Engineering focus:** Full-stack **TypeScript / Next.js 15 / React 19**, **Python / FastAPI**, **PostgreSQL (Neon / TLS)**, **Tauri / Rust**, security hardening (`scrypt`, CSP, RBAC, rate limiting), and automated verification (`Vitest`, `pytest`).
-- **2027 commitment:** Commit cleanly, ship end-to-end, verify everything live — every single day.
+  <a href="https://power-pulse-bd.vercel.app"><img src="https://img.shields.io/badge/PowerPulse%20BD-Live%20App-34D399?style=flat-square&logo=vercel&logoColor=04110B" alt="PowerPulse BD Live" /></a>
+  <a href="https://github.com/EHMahi9/Power-Pulse-Bd"><img src="https://img.shields.io/badge/Repo-0B221D?style=flat-square&logo=github&logoColor=99F6E4" alt="PowerPulse BD Code" /></a>
+  &nbsp;
+  <a href="https://hospital-doctor-duty-roster.vercel.app"><img src="https://img.shields.io/badge/DutyRoster-Live%20App-2DD4BF?style=flat-square&logo=vercel&logoColor=04110B" alt="DutyRoster Live" /></a>
+  <a href="https://github.com/EHMahi9/hospital-doctor-duty-roster"><img src="https://img.shields.io/badge/Repo-0B221D?style=flat-square&logo=github&logoColor=99F6E4" alt="DutyRoster Code" /></a>
+  &nbsp;
+  <a href="https://drmomenul.vercel.app"><img src="https://img.shields.io/badge/Dr.%20Momenul%20AI-Live%20App-5EEAD4?style=flat-square&logo=vercel&logoColor=04110B" alt="Dr. Momenul AI Live" /></a>
+  <a href="https://github.com/EHMahi9/Dr.-Md.-Momenul-Islam"><img src="https://img.shields.io/badge/Repo-0B221D?style=flat-square&logo=github&logoColor=99F6E4" alt="Dr. Momenul AI Code" /></a>
+  <br/>
+  <a href="https://studypdfbd.vercel.app"><img src="https://img.shields.io/badge/StudyPDF-Live%20App-34D399?style=flat-square&logo=vercel&logoColor=04110B" alt="StudyPDF Live" /></a>
+  <a href="https://github.com/EHMahi9/StudyPDF"><img src="https://img.shields.io/badge/Repo-0B221D?style=flat-square&logo=github&logoColor=99F6E4" alt="StudyPDF Code" /></a>
+  &nbsp;
+  <a href="https://helios-track-distributed-solar-moni.vercel.app"><img src="https://img.shields.io/badge/HeliosTrack-Live%20App-14B8A6?style=flat-square&logo=vercel&logoColor=04110B" alt="HeliosTrack Live" /></a>
+  <a href="https://github.com/EHMahi9/HeliosTrack---Distributed-Solar-Monitoring-System"><img src="https://img.shields.io/badge/Repo-0B221D?style=flat-square&logo=github&logoColor=99F6E4" alt="HeliosTrack Code" /></a>
+  &nbsp;
+  <a href="https://github.com/EHMahi9/Mahi-Launcher"><img src="https://img.shields.io/badge/Mahi%20Launcher-Tauri%20%2F%20Rust-0D2621?style=flat-square&logo=github&logoColor=34D399" alt="Mahi Launcher Code" /></a>
+  &nbsp;
+  <a href="https://github.com/EHMahi9/Multi-AI-Orchestrator"><img src="https://img.shields.io/badge/Multi--AI%20Council-Electron-0D2621?style=flat-square&logo=github&logoColor=99F6E4" alt="Multi-AI Orchestrator Code" /></a>
+</div>
 
 <br/>
-
-## Flagship Systems (Live & Verified)
-
-| Project | Stack | What It Actually Solves | Links |
-| :--- | :--- | :--- | :--- |
-| **PowerPulse BD v2.0** | `Next.js 15` `React 19` `Drizzle` `Neon PG` `Google OAuth` | BERC LT-A bill simulator, IPS survival planner (`303 W → 2h 31m`), 100% net-metering ROI across all 64 districts, B2B Solar EPC Proposal Studio (EN/BN PDF + WhatsApp), SREDA SID checklist & coordinate outage radar. | [Live](https://power-pulse-bd.vercel.app) · [Code](https://github.com/EHMahi9/Power-Pulse-Bd) |
-| **Hospital Doctor Duty Roster** | `React` `TypeScript` `FastAPI` `PostgreSQL` `Docker` | Conflict-free monthly hospital shift scheduling with fairness scoring, leave controls, clinic letterhead PDF/Excel exports, and EN/BN WhatsApp digests. | [Live](https://hospital-doctor-duty-roster.vercel.app) · [Code](https://github.com/EHMahi9/hospital-doctor-duty-roster) |
-| **Dr. Md. Momenul Islam AI** | `React` `FastAPI` `PG 16 TLS` `Hybrid RAG` `OpenVoiceV2` | Two-tier bilingual clinical health info platform (Bangla/Banglish/EN) + RBAC surgical study mode (`7,962` chunks), 999 emergency safety gates, and neural tribute voice sidecar. | [Live](https://drmomenul.vercel.app) · [Code](https://github.com/EHMahi9/Dr.-Md.-Momenul-Islam) |
-| **StudyPDF** | `TypeScript` `React` `KaTeX` `PDF Text Layer` | Local-first AI-notes-to-PDF engine featuring a searchable `NotoSansBengali` text layer, hardened KaTeX math rendering, offline document history, and **229 automated tests**. | [Live](https://studypdfbd.vercel.app) · [Code](https://github.com/EHMahi9/StudyPDF) |
-| **HeliosTrack** | `Next.js` `Electron` `Express` `MySQL/TiDB TLS` `Socket.io` | Distributed IoT solar fleet telemetry with live WebSocket power flow synoptics, CSPRNG device keys, strict CORS/TLS, and desktop packaging. | [Live](https://helios-track-distributed-solar-moni.vercel.app) · [Code](https://github.com/EHMahi9/HeliosTrack---Distributed-Solar-Monitoring-System) |
-| **Mahi Launcher** | `Tauri` `Rust` `React` `TypeScript` | Native desktop productivity & AI launcher hardened with strict Tauri CSP, zero raw sidecar token exposure, offline Bengali-ready fonts, and **70 Vitest tests**. | [Code](https://github.com/EHMahi9/Mahi-Launcher) |
-| **Multi-AI Orchestrator** | `Electron` `TypeScript` `React 19` `Node.js` | Desktop multi-model consensus council coordinating parallel critique and synthesis with `PathGuard` isolation and SHA-256 approval gates. | [Code](https://github.com/EHMahi9/Multi-AI-Orchestrator) |
 
 <details>
-<summary><b>More Public Shipped Projects (Web, Platforms & Architecture)</b></summary>
+<summary><b>+ More Public Shipped Projects (8 Web, Platform &amp; Infra Repos)</b></summary>
 
 <br/>
 
-| Project | Focus | Links |
-| :--- | :--- | :--- |
-| **KrishiHaat Bangladesh** | Agri-commerce marketplace connecting farms & buyers | [Live](https://krishihaatbangladesh.vercel.app) · [Client](https://github.com/EHMahi9/Krishihaat-Bangladesh-client) · [Server](https://github.com/EHMahi9/Krishihaat-Bangladesh-server) |
-| **Bongo Academy** | Football scout & youth player development platform | [Live](https://bongoacademy.vercel.app) · [Code](https://github.com/EHMahi9/Bongo-Academy-Scout-Development-Platform) |
-| **NoboGhat Bangladesh** | Waterway travel & booking web platform | [Live](https://noboghatbangladesh.vercel.app) · [Code](https://github.com/EHMahi9/NoboGhat-Bangladesh) |
-| **RelayOps** | Webhook gateway architecture — retries, replay & monitoring | [Code](https://github.com/EHMahi9/RelayOps) |
-| **MentorLagbe** | Mentorship matching client & API | [Live](https://mentorlagbe-five.vercel.app) · [Client](https://github.com/EHMahi9/MentorLagbe-Client) · [Server](https://github.com/EHMahi9/MentorLagbe-Server) |
-| **BazarDor** | Market price explorer web app | [Live](https://bazar-dor-ten.vercel.app) · [Code](https://github.com/EHMahi9/Bazar-Dor) |
-| **TimelessHQ** | Modern storefront & team showcase | [Live](https://timelesshq.vercel.app) · [Code](https://github.com/EHMahi9/TimelessHQ) |
-| **FitLog** | Next.js daily workout planner | [Live](https://fit-log-mahi.vercel.app) · [Code](https://github.com/EHMahi9/B14-A6-Fit-Log) |
+<p align="center">
+  <a href="https://krishihaatbangladesh.vercel.app"><img src="https://img.shields.io/badge/KrishiHaat%20BD-Agri--Commerce-14B8A6?style=for-the-badge&logo=vercel&logoColor=04110B" alt="KrishiHaat Live" /></a>
+  <a href="https://bongoacademy.vercel.app"><img src="https://img.shields.io/badge/Bongo%20Academy-Football%20Tech-34D399?style=for-the-badge&logo=vercel&logoColor=04110B" alt="Bongo Academy Live" /></a>
+  <a href="https://noboghatbangladesh.vercel.app"><img src="https://img.shields.io/badge/NoboGhat%20BD-Waterway%20Booking-2DD4BF?style=for-the-badge&logo=vercel&logoColor=04110B" alt="NoboGhat Live" /></a>
+  <a href="https://github.com/EHMahi9/RelayOps"><img src="https://img.shields.io/badge/RelayOps-Webhook%20Gateway-0D2621?style=for-the-badge&logo=github&logoColor=99F6E4" alt="RelayOps Repo" /></a>
+  <br/>
+  <a href="https://mentorlagbe-five.vercel.app"><img src="https://img.shields.io/badge/MentorLagbe-Mentorship-0D2621?style=for-the-badge&logo=vercel&logoColor=34D399" alt="MentorLagbe Live" /></a>
+  <a href="https://bazar-dor-ten.vercel.app"><img src="https://img.shields.io/badge/BazarDor-Market%20Prices-0D2621?style=for-the-badge&logo=vercel&logoColor=2DD4BF" alt="BazarDor Live" /></a>
+  <a href="https://timelesshq.vercel.app"><img src="https://img.shields.io/badge/TimelessHQ-Storefront-0D2621?style=for-the-badge&logo=vercel&logoColor=5EEAD4" alt="TimelessHQ Live" /></a>
+  <a href="https://fit-log-mahi.vercel.app"><img src="https://img.shields.io/badge/FitLog-Workout%20Planner-0D2621?style=for-the-badge&logo=vercel&logoColor=99F6E4" alt="FitLog Live" /></a>
+</p>
 
 </details>
 
@@ -73,21 +80,13 @@ Software Engineering undergraduate at **Daffodil International University** buil
 
 <br/>
 
-## Engineering Stack
-
+<!-- ENGINEERING STACK HUD -->
 <div align="center">
+  <img src="./assets/tech-stack-hud.svg" alt="Engineering Stack Matrix — Languages, Frontend & Desktop, Backend & AI, Data & Infrastructure" width="100%" />
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript` · `Python` · `Java` · `Rust` · `SQL` · `C` |
-| **Frontend & Desktop** | `Next.js 15` · `React 19` · `Tailwind CSS v4` · `Tauri` · `Electron` · `Recharts` |
-| **Backend & AI** | `FastAPI` · `Node.js` · `Express` · `Hybrid RAG` · `Drizzle ORM` · `Zod` |
-| **Data & Infra** | `PostgreSQL (Neon / TLS)` · `MySQL (TiDB Cloud)` · `MongoDB` · `Docker` · `Vercel` · `Linux` |
+  <br/><br/>
 
-<br/>
-
-[![Core Stack](https://skillicons.dev/icons?i=ts,js,py,java,rust,nextjs,react,tailwind,fastapi,nodejs,postgres,mysql,mongodb,docker,vercel,linux,git,github&perline=9)](https://github.com/EHMahi9)
-
+  [![Core Stack](https://skillicons.dev/icons?i=ts,js,py,java,rust,nextjs,react,tailwind,fastapi,nodejs,postgres,mysql,mongodb,docker,vercel,linux,git,github&perline=9)](https://github.com/EHMahi9)
 </div>
 
 <br/>
@@ -96,8 +95,7 @@ Software Engineering undergraduate at **Daffodil International University** buil
 
 <br/>
 
-## Activity & Momentum
-
+<!-- ACTIVITY & MOMENTUM -->
 <div align="center">
   <img width="100%" src="./assets/contribution-skyline.svg" alt="3D Isometric Cyber-City Contribution Skyline — Live 53 Weeks" />
   <br/><br/>
@@ -106,48 +104,25 @@ Software Engineering undergraduate at **Daffodil International University** buil
 
 <br/>
 
-## Beyond the Code — Playing Style
+<img src="./assets/glitch-divider.svg" alt="" width="100%" />
 
+<br/>
+
+<!-- BEYOND THE CODE — TACTICAL FOOTBALL HUD -->
 <div align="center">
   <img width="100%" src="./assets/contribution-pitch.svg" alt="Tactical Football Pitch Heatmap & Passing Network — Live GitHub Contributions" />
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="52%">
-
-| Engineering | Football Pitch |
-| :--- | :--- |
-| Clean UI & Interaction | Ball Control |
-| Strict TypeScript & Security | Tactical Discipline |
-| Systems & RAG Design | Reading the Game |
-| Product Intuition | Creativity |
-| Daily Commits (2027) | Stamina |
-| Shipping & Testing | Putting It in the Net |
-
-</td>
-<td width="48%" align="center">
-
-<img src="./assets/football-motion.svg" alt="Animated Jade Football" width="320"/>
-
-<br/>
-
-<sub><i>The pitch is my IDE. Every commit is a pass. Ship it like a goal.</i></sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/quran-reflection.svg" alt="Surah Ash-Sharh 94:5-6 — For indeed, with hardship comes ease." width="600"/>
   <br/><br/>
-  <img src="./assets/career-pipeline.svg" alt="Code → Build → Verify → Ship → Repeat" width="760"/>
+  <img width="100%" src="./assets/playing-style-hud.svg" alt="Engineering × Football DNA — Tactical Discipline, Reading the Game, Finishing in the Net" />
+  <br/><br/>
+  <img src="./assets/football-motion.svg" alt="Animated Jade Football" width="360"/>
+  <br/>
+  <sub><i>The pitch is my IDE. Every commit is a pass. Ship it like a goal.</i></sub>
+  <br/><br/>
+  <img src="./assets/quran-reflection.svg" alt="Surah Ash-Sharh 94:5-6 — For indeed, with hardship comes ease." width="620"/>
+  <br/><br/>
+  <img src="./assets/career-pipeline.svg" alt="Code → Build → Verify → Ship → Repeat" width="780"/>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=EHMahi9&label=Profile%20Views&color=14B8A6&style=for-the-badge&labelColor=050E0C" alt="EHMahi9 Profile Views" />
   <br/><br/>
-  <sub><b>Updated January 2027</b> · Built with discipline, faith, and daily commits. <b>Més que un club.</b></sub>
+  <sub><b>Season 2027</b> · Software Engineering, DIU · Built with discipline, faith, and daily commits. <b>Més que un club.</b></sub>
 </div>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="ps-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040C0A"/>
+      <stop offset="100%" stop-color="#081C18"/>
+    </linearGradient>
+    <linearGradient id="ps-link" gradientUnits="userSpaceOnUse" x1="480" y1="0" x2="720" y2="0">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#99F6E4"/>
+    </linearGradient>
+    <clipPath id="ps-clip"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ps-clip)">
+    <rect width="1200" height="260" fill="url(#ps-bg)"/>
+    <text x="34" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#5EEAD4" letter-spacing="2">03 // ENGINEERING × FOOTBALL DNA</text>
+    <text x="1166" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#99F6E4">MÉS QUE UN CLUB</text>
+
+    <!-- 6 Paired Tactical Mapping Rows -->
+    <g font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13.5" font-weight="600">
+      <!-- Row 1 -->
+      <g transform="translate(36, 56)">
+        <rect width="440" height="27" rx="7" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.24"/>
+        <text x="16" y="18" fill="#F8FAFC">Clean UI &amp; Micro-Interactions</text>
+        <line x1="448" y1="13.5" x2="680" y2="13.5" stroke="url(#ps-link)" stroke-width="1.5" stroke-dasharray="6 8">
+          <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.8s" repeatCount="indefinite"/>
+        </line>
+        <rect x="688" width="440" height="27" rx="7" fill="#0D2C28" stroke="#34D399" stroke-opacity="0.32"/>
+        <text x="1112" y="18" text-anchor="end" fill="#6EE7B7">Ball Control &amp; First Touch</text>
+      </g>
+      <!-- Row 2 -->
+      <g transform="translate(36, 89)">
+        <rect width="440" height="27" rx="7" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.24"/>
+        <text x="16" y="18" fill="#F8FAFC">Strict TypeScript &amp; Security</text>
+        <line x1="448" y1="13.5" x2="680" y2="13.5" stroke="url(#ps-link)" stroke-width="1.5" stroke-dasharray="6 8">
+          <animate attributeName="stroke-dashoffset" from="28" to="0" dur="2.0s" repeatCount="indefinite"/>
+        </line>
+        <rect x="688" width="440" height="27" rx="7" fill="#0D2C28" stroke="#34D399" stroke-opacity="0.32"/>
+        <text x="1112" y="18" text-anchor="end" fill="#6EE7B7">Tactical Discipline</text>
+      </g>
+      <!-- Row 3 -->
+      <g transform="translate(36, 122)">
+        <rect width="440" height="27" rx="7" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.24"/>
+        <text x="16" y="18" fill="#F8FAFC">Systems &amp; Hybrid RAG Design</text>
+        <line x1="448" y1="13.5" x2="680" y2="13.5" stroke="url(#ps-link)" stroke-width="1.5" stroke-dasharray="6 8">
+          <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.6s" repeatCount="indefinite"/>
+        </line>
+        <rect x="688" width="440" height="27" rx="7" fill="#0D2C28" stroke="#34D399" stroke-opacity="0.32"/>
+        <text x="1112" y="18" text-anchor="end" fill="#6EE7B7">Reading the Game</text>
+      </g>
+      <!-- Row 4 -->
+      <g transform="translate(36, 155)">
+        <rect width="440" height="27" rx="7" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.24"/>
+        <text x="16" y="18" fill="#F8FAFC">Product Intuition &amp; Craft</text>
+        <line x1="448" y1="13.5" x2="680" y2="13.5" stroke="url(#ps-link)" stroke-width="1.5" stroke-dasharray="6 8">
+          <animate attributeName="stroke-dashoffset" from="28" to="0" dur="2.2s" repeatCount="indefinite"/>
+        </line>
+        <rect x="688" width="440" height="27" rx="7" fill="#0D2C28" stroke="#34D399" stroke-opacity="0.32"/>
+        <text x="1112" y="18" text-anchor="end" fill="#6EE7B7">Creativity on the Wing</text>
+      </g>
+      <!-- Row 5 -->
+      <g transform="translate(36, 188)">
+        <rect width="440" height="27" rx="7" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.24"/>
+        <text x="16" y="18" fill="#F8FAFC">Daily Commits (2027 Goal)</text>
+        <line x1="448" y1="13.5" x2="680" y2="13.5" stroke="url(#ps-link)" stroke-width="1.5" stroke-dasharray="6 8">
+          <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.7s" repeatCount="indefinite"/>
+        </line>
+        <rect x="688" width="440" height="27" rx="7" fill="#0D2C28" stroke="#34D399" stroke-opacity="0.32"/>
+        <text x="1112" y="18" text-anchor="end" fill="#6EE7B7">90-Minute Stamina</text>
+      </g>
+      <!-- Row 6 -->
+      <g transform="translate(36, 221)">
+        <rect width="440" height="27" rx="7" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.24"/>
+        <text x="16" y="18" fill="#F8FAFC">Tests, Live QA &amp; Prod Ship</text>
+        <line x1="448" y1="13.5" x2="680" y2="13.5" stroke="url(#ps-link)" stroke-width="1.5" stroke-dasharray="6 8">
+          <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.9s" repeatCount="indefinite"/>
+        </line>
+        <rect x="688" width="440" height="27" rx="7" fill="#0D2C28" stroke="#5EEAD4" stroke-opacity="0.45"/>
+        <text x="1112" y="18" text-anchor="end" fill="#99F6E4">Finishing in the Net</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="17.5" fill="none" stroke="#2DD4BF" stroke-opacity="0.3" stroke-width="1"/>
+</svg>
