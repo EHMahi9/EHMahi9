@@ -15,7 +15,15 @@
   <br/><br/>
 
   <img src="./assets/stats-2027.svg" alt="2026–2027 Engineering Snapshot: 828 Contributions, 784 Commits, 26 Public Repos, 12+ Live Apps" width="100%" />
+
+  <br/><br/>
+
+  <img src="./assets/glitch-terminal.svg" alt="Live Cyberpunk Telemetry Terminal — EHMahi9 Season 2027" width="88%" />
 </div>
+
+<br/>
+
+<img src="./assets/glitch-divider.svg" alt="" width="100%" />
 
 <br/>
 
@@ -61,6 +69,10 @@ Software Engineering undergraduate at **Daffodil International University** (`CG
 
 <br/>
 
+<img src="./assets/glitch-divider.svg" alt="" width="100%" />
+
+<br/>
+
 ## Engineering Stack
 
 <div align="center">
@@ -77,6 +89,10 @@ Software Engineering undergraduate at **Daffodil International University** (`CG
 [![Core Stack](https://skillicons.dev/icons?i=ts,js,py,java,rust,nextjs,react,tailwind,fastapi,nodejs,postgres,mysql,mongodb,docker,vercel,linux,git,github&perline=9)](https://github.com/EHMahi9)
 
 </div>
+
+<br/>
+
+<img src="./assets/glitch-divider.svg" alt="" width="100%" />
 
 <br/>
 

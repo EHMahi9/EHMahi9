@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36">
+  <defs>
+    <linearGradient id="d-line" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="1180" y2="0">
+      <stop offset="0%" stop-color="#050E0C" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#14B8A6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#2DD4BF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#050E0C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="d-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#99F6E4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="20" y="17" width="1160" height="1.5" rx="0.75" fill="url(#d-line)"/>
+  <rect x="-180" y="16.2" width="180" height="3" rx="1.5" fill="url(#d-pulse)">
+    <animate attributeName="x" values="-180;1220" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center cyber diamond pill -->
+  <g transform="translate(600, 18)">
+    <rect x="-112" y="-12" width="224" height="24" rx="12" fill="#061411" stroke="#2DD4BF" stroke-opacity="0.48" stroke-width="1"/>
+    <polygon points="-96,0 -91,-4.5 -86,0 -91,4.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#99F6E4" letter-spacing="1.6">SYS // 2027.BUILD</text>
+    <polygon points="86,0 91,-4.5 96,0 91,4.5" fill="#2DD4BF">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="1.6s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+</svg>

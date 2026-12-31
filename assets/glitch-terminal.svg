@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196">
+  <defs>
+    <linearGradient id="gt-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040C0A"/>
+      <stop offset="100%" stop-color="#091D1A"/>
+    </linearGradient>
+    <linearGradient id="gt-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="gt-clip"><rect width="900" height="196" rx="16"/></clipPath>
+    <clipPath id="gt-type1"><rect x="28" y="66" width="0" height="24"><animate attributeName="width" values="0;720;720;0" keyTimes="0;0.24;0.90;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="gt-type2"><rect x="28" y="96" width="0" height="24"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.22;0.48;0.90;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="gt-type3"><rect x="28" y="126" width="0" height="24"><animate attributeName="width" values="0;0;720;720;0" keyTimes="0;0.46;0.70;0.90;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#gt-clip)">
+    <rect width="900" height="196" fill="url(#gt-bg)"/>
+    <rect x="0" y="-44" width="900" height="44" fill="url(#gt-scan)">
+      <animate attributeName="y" values="-44;210" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Terminal Title Bar -->
+    <rect width="900" height="38" fill="#0B221D" fill-opacity="0.9"/>
+    <line x1="0" y1="38" x2="900" y2="38" stroke="#2DD4BF" stroke-opacity="0.28"/>
+    <circle cx="24" cy="19" r="5" fill="#FB7185" opacity="0.85"/>
+    <circle cx="42" cy="19" r="5" fill="#FBBF24" opacity="0.85"/>
+    <circle cx="60" cy="19" r="5" fill="#34D399" opacity="0.95"/>
+
+    <!-- Glitching Window Title -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">
+      <text x="450" y="23" text-anchor="middle" fill="#2DD4BF" opacity="0">
+        ehmahi9@dhaka:~/season-2027 — live-telemetry
+        <animate attributeName="opacity" dur="4.6s" repeatCount="indefinite" keyTimes="0;0.84;0.86;0.88;0.90;1" values="0;0;0.85;0;0.9;0"/>
+        <animateTransform attributeName="transform" type="translate" dur="4.6s" repeatCount="indefinite" keyTimes="0;0.84;0.86;0.88;0.90;1" values="0 0;0 0;-4 0;3 0;-2 0;0 0"/>
+      </text>
+      <text x="450" y="23" text-anchor="middle" fill="#FB7185" opacity="0">
+        ehmahi9@dhaka:~/season-2027 — live-telemetry
+        <animate attributeName="opacity" dur="4.6s" repeatCount="indefinite" keyTimes="0;0.84;0.86;0.89;1" values="0;0;0.75;0;0"/>
+        <animateTransform attributeName="transform" type="translate" dur="4.6s" repeatCount="indefinite" keyTimes="0;0.84;0.86;0.89;1" values="0 0;0 0;4 0;0 0;0 0"/>
+      </text>
+      <text x="450" y="23" text-anchor="middle" fill="#99F6E4">
+        ehmahi9@dhaka:~/season-2027 — live-telemetry
+      </text>
+    </g>
+
+    <!-- Animated Heartbeat Pulse Line on Right -->
+    <path d="M 670 112 L 720 112 L 736 90 L 752 134 L 768 78 L 784 124 L 798 112 L 872 112"
+      fill="none" stroke="#134E4A" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 670 112 L 720 112 L 736 90 L 752 134 L 768 78 L 784 124 L 798 112 L 872 112"
+      fill="none" stroke="#34D399" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="140 240">
+      <animate attributeName="stroke-dashoffset" from="380" to="0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <text x="771" y="154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#5EEAD4" opacity="0.78" letter-spacing="1.2">HEARTBEAT · 2027</text>
+
+    <!-- Typed Terminal Lines -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+      <g clip-path="url(#gt-type1)">
+        <text x="28" y="83" fill="#34D399">$ ship<tspan fill="#94A3B8"> --active </tspan><tspan fill="#F8FAFC">"PowerPulse BD · DutyRoster · StudyPDF"</tspan></text>
+      </g>
+      <g clip-path="url(#gt-type2)">
+        <text x="28" y="113" fill="#2DD4BF">$ stack<tspan fill="#94A3B8"> --prod </tspan><tspan fill="#CCFBF1">"Next.js 15 · FastAPI · PG TLS · Rust"</tspan></text>
+      </g>
+      <g clip-path="url(#gt-type3)">
+        <text x="28" y="143" fill="#99F6E4">$ streak<tspan fill="#94A3B8"> --year 2027 </tspan><tspan fill="#34D399">"commit daily · verify live ✓"</tspan></text>
+      </g>
+    </g>
+
+    <!-- Bottom prompt line + blinking cursor -->
+    <text x="28" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748B">
+      &gt; <tspan fill="#5EEAD4">ready for the next build</tspan>
+    </text>
+    <rect x="220" y="165" width="7" height="13" rx="1" fill="#34D399">
+      <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="194.5" rx="15.5" fill="none" stroke="#2DD4BF" stroke-opacity="0.32" stroke-width="1"/>
+</svg>
