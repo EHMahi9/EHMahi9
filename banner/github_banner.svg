@@ -319,7 +319,7 @@
 
     <!-- Stack line -->
     <text x="68" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94A3B8">
-      Next.js 15  ·  TypeScript  ·  FastAPI  ·  PostgreSQL  ·  Tauri / Rust  ·  DIU SWE (3.67)
+      Next.js 15  ·  TypeScript  ·  FastAPI  ·  PostgreSQL  ·  Tauri / Rust  ·  DIU SWE
     </text>
 
     <!-- Minimal Floating Badge Tags -->

@@ -29,7 +29,7 @@
 
 ## About Me
 
-Software Engineering undergraduate at **Daffodil International University** (`CGPA 3.67`) building **production web apps, B2B workflow systems, desktop developer tools, and bilingual AI platforms** — turning messy real-world problems in Bangladesh into fast, reliable software.
+Software Engineering undergraduate at **Daffodil International University** building **production web apps, B2B workflow systems, desktop developer tools, and bilingual AI platforms** — turning messy real-world problems in Bangladesh into fast, reliable software.
 
 - **Shipping today:** Energy intelligence SaaS (**PowerPulse BD v2.0**), healthcare shift scheduling (**DutyRoster**), bilingual clinical RAG (**Dr. Md. Momenul Islam AI**), and local-first academic tooling (**StudyPDF**).
 - **Engineering focus:** Full-stack **TypeScript / Next.js 15 / React 19**, **Python / FastAPI**, **PostgreSQL (Neon / TLS)**, **Tauri / Rust**, security hardening (`scrypt`, CSP, RBAC, rate limiting), and automated verification (`Vitest`, `pytest`).
