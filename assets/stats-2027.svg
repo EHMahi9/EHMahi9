@@ -1,50 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="122" viewBox="0 0 1200 122">
   <defs>
-    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#08162E"/>
-      <stop offset="100%" stop-color="#0D1117"/>
+    <linearGradient id="st-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#99F6E4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="st-clip"><rect width="1200" height="122" rx="16"/></clipPath>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="126" rx="16" fill="url(#stripBg)" stroke="#1E3A5F" stroke-width="1"/>
+  <g clip-path="url(#st-clip)">
+    <rect x="0.75" y="0.75" width="1198.5" height="120.5" rx="16" fill="#061411" stroke="#2DD4BF" stroke-opacity="0.3" stroke-width="1"/>
+    <!-- Animated top border energy pulse -->
+    <rect x="-220" y="0" width="220" height="2.5" fill="url(#st-sweep)">
+      <animate attributeName="x" values="-220;1260" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
 
-  <!-- Card 1 -->
-  <g transform="translate(24, 18)">
-    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">2026 CONTRIBUTIONS</text>
-    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#F8FAFC">828</text>
-    <rect x="180" y="22" width="22" height="4" rx="2" fill="#34D399"/>
-  </g>
+    <!-- Card 1 -->
+    <g transform="translate(22, 16)">
+      <rect width="220" height="90" rx="12" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.28"/>
+      <text x="20" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#99F6E4" letter-spacing="1.2">2026 CONTRIBUTIONS</text>
+      <text x="20" y="68" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="33" font-weight="800" fill="#F8FAFC">828</text>
+      <circle cx="192" cy="28" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.5s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="20" y="79" width="180" height="2" rx="1" fill="#134E4A"/>
+      <rect x="20" y="79" width="152" height="2" rx="1" fill="#34D399"/>
+    </g>
 
-  <!-- Card 2 -->
-  <g transform="translate(258, 18)">
-    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">COMMITS (2026)</text>
-    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#38BDF8">784</text>
-    <rect x="180" y="22" width="22" height="4" rx="2" fill="#164BE8"/>
-  </g>
+    <!-- Card 2 -->
+    <g transform="translate(256, 16)">
+      <rect width="220" height="90" rx="12" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.28"/>
+      <text x="20" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#99F6E4" letter-spacing="1.2">COMMITS SHIPPED</text>
+      <text x="20" y="68" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="33" font-weight="800" fill="#34D399">784</text>
+      <circle cx="192" cy="28" r="4" fill="#2DD4BF">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.5s" begin="0.5s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="20" y="79" width="180" height="2" rx="1" fill="#134E4A"/>
+      <rect x="20" y="79" width="144" height="2" rx="1" fill="#2DD4BF"/>
+    </g>
 
-  <!-- Card 3 -->
-  <g transform="translate(492, 18)">
-    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">PUBLIC REPOS</text>
-    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFD43B">26</text>
-    <rect x="180" y="22" width="22" height="4" rx="2" fill="#FFD43B"/>
-  </g>
+    <!-- Card 3 -->
+    <g transform="translate(490, 16)">
+      <rect width="220" height="90" rx="12" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.28"/>
+      <text x="20" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#99F6E4" letter-spacing="1.2">PUBLIC REPOS</text>
+      <text x="20" y="68" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="33" font-weight="800" fill="#5EEAD4">26</text>
+      <circle cx="192" cy="28" r="4" fill="#5EEAD4">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.5s" begin="1.0s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="20" y="79" width="180" height="2" rx="1" fill="#134E4A"/>
+      <rect x="20" y="79" width="128" height="2" rx="1" fill="#5EEAD4"/>
+    </g>
 
-  <!-- Card 4 -->
-  <g transform="translate(726, 18)">
-    <rect width="220" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">LIVE DEPLOYED APPS</text>
-    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#34D399">12+</text>
-    <rect x="180" y="22" width="22" height="4" rx="2" fill="#34D399"/>
-  </g>
+    <!-- Card 4 -->
+    <g transform="translate(724, 16)">
+      <rect width="220" height="90" rx="12" fill="#0B221D" stroke="#2DD4BF" stroke-opacity="0.28"/>
+      <text x="20" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#99F6E4" letter-spacing="1.2">LIVE DEPLOYED</text>
+      <text x="20" y="68" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="33" font-weight="800" fill="#99F6E4">12+</text>
+      <circle cx="192" cy="28" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.5s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="20" y="79" width="180" height="2" rx="1" fill="#134E4A"/>
+      <rect x="20" y="79" width="138" height="2" rx="1" fill="#99F6E4"/>
+    </g>
 
-  <!-- Card 5 -->
-  <g transform="translate(960, 18)">
-    <rect width="216" height="92" rx="12" fill="#0F2142" fill-opacity="0.7" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="1.2">ACTIVE SEASON</text>
-    <text x="20" y="69" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#FB7185">2027</text>
-    <rect x="176" y="22" width="22" height="4" rx="2" fill="#E53935"/>
+    <!-- Card 5 -->
+    <g transform="translate(958, 16)">
+      <rect width="220" height="90" rx="12" fill="#0D2C28" stroke="#5EEAD4" stroke-opacity="0.55"/>
+      <text x="20" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#CCFBF1" letter-spacing="1.2">ACTIVE SEASON</text>
+      <text x="20" y="68" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="31" font-weight="800" fill="#6EE7B7">2027</text>
+      <circle cx="192" cy="28" r="4" fill="#99F6E4">
+        <animate attributeName="r" values="3.5;6;3.5" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="20" y="79" width="180" height="2" rx="1" fill="#134E4A"/>
+      <rect x="20" y="79" width="180" height="2" rx="1" fill="#6EE7B7">
+        <animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
   </g>
 </svg>

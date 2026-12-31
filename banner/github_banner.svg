@@ -1,100 +1,263 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050B18"/>
-      <stop offset="50%" stop-color="#08162E"/>
-      <stop offset="100%" stop-color="#0D1117"/>
+    <!-- Option B Botanical Jade & Deep Pine Background -->
+    <linearGradient id="ab-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040C0A"/>
+      <stop offset="48%" stop-color="#091D1A"/>
+      <stop offset="100%" stop-color="#061215"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#164BE8"/>
-      <stop offset="48%" stop-color="#38BDF8"/>
-      <stop offset="72%" stop-color="#FFD43B"/>
-      <stop offset="100%" stop-color="#E53935"/>
+
+    <!-- Static Rail Gradient -->
+    <linearGradient id="ab-rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.3"/>
+      <stop offset="28%" stop-color="#14B8A6"/>
+      <stop offset="62%" stop-color="#34D399"/>
+      <stop offset="86%" stop-color="#99F6E4"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.25"/>
     </linearGradient>
-    <linearGradient id="pillGlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#164BE8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#E53935" stop-opacity="0.14"/>
+
+    <!-- Animated Rail Energy Pulse -->
+    <linearGradient id="ab-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#99F6E4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="haloLeft" cx="18%" cy="30%" r="42%">
-      <stop offset="0%" stop-color="#164BE8" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#164BE8" stop-opacity="0"/>
+
+    <!-- Animated Shimmer Wordmark -->
+    <linearGradient id="ab-name" x1="-30%" y1="0%" x2="130%" y2="0%">
+      <stop offset="0%" stop-color="#E2F8F3"/>
+      <stop offset="38%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#5EEAD4">
+        <animate attributeName="stop-color" values="#F8FAFC;#5EEAD4;#99F6E4;#F8FAFC" dur="4.2s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="72%" stop-color="#CCFBF1"/>
+      <stop offset="100%" stop-color="#34D399"/>
+      <animate attributeName="x1" values="-60%;60%;-60%" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;220%;100%" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Cyber Scanline Sweep -->
+    <linearGradient id="ab-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#2DD4BF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Radar Sweep Wedge -->
+    <linearGradient id="ab-radar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Aurora Gradients -->
+    <radialGradient id="ab-aurora1" cx="79%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#0D9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+      <animate attributeName="cx" values="79%;73%;79%" dur="9s" repeatCount="indefinite"/>
     </radialGradient>
-    <radialGradient id="haloRight" cx="84%" cy="68%" r="40%">
-      <stop offset="0%" stop-color="#E53935" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#E53935" stop-opacity="0"/>
+    <radialGradient id="ab-aurora2" cx="14%" cy="88%" r="44%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+      <animate attributeName="cy" values="88%;74%;88%" dur="11s" repeatCount="indefinite"/>
     </radialGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#94A3B8" stroke-width="0.45" stroke-opacity="0.11"/>
+
+    <radialGradient id="ab-orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#99F6E4" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Cyber Grid -->
+    <pattern id="ab-grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M 46 0 L 0 0 0 46" fill="none" stroke="#5EEAD4" stroke-width="0.45" stroke-opacity="0.095"/>
     </pattern>
+
+    <!-- Micro Scanline Texture -->
+    <pattern id="ab-crt" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#2DD4BF" fill-opacity="0.025"/>
+    </pattern>
+
+    <filter id="ab-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="ab-clip">
+      <rect width="1200" height="340" rx="20"/>
+    </clipPath>
   </defs>
 
-  <!-- Canvas -->
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#haloLeft)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#haloRight)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <g clip-path="url(#ab-clip)">
+    <!-- Base Layers -->
+    <rect width="1200" height="340" fill="url(#ab-bg)"/>
+    <rect width="1200" height="340" fill="url(#ab-aurora1)"/>
+    <rect width="1200" height="340" fill="url(#ab-aurora2)"/>
+    <rect width="1200" height="340" fill="url(#ab-grid)"/>
+    <rect width="1200" height="340" fill="url(#ab-crt)"/>
 
-  <!-- Subtle architectural border & top/bottom accent rails -->
-  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#1E3A5F" stroke-width="1"/>
-  <rect x="18" y="0" width="1164" height="3" rx="1.5" fill="url(#accent)"/>
-  <rect x="18" y="317" width="1164" height="3" rx="1.5" fill="url(#accent)"/>
+    <!-- Breathing Aurora Waves -->
+    <path d="M -20 290 C 260 220, 480 320, 790 210 C 980 142, 1110 175, 1220 120 L 1220 360 L -20 360 Z" fill="#2DD4BF" fill-opacity="0.06">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M -20 290 C 260 220, 480 320, 790 210 C 980 142, 1110 175, 1220 120 L 1220 360 L -20 360 Z;
+                M -20 270 C 290 255, 510 275, 810 190 C 1000 130, 1120 195, 1220 148 L 1220 360 L -20 360 Z;
+                M -20 290 C 260 220, 480 320, 790 210 C 980 142, 1110 175, 1220 120 L 1220 360 L -20 360 Z"/>
+    </path>
+    <path d="M -20 315 C 310 250, 560 330, 860 235 C 1020 185, 1120 205, 1220 165 L 1220 360 L -20 360 Z" fill="#34D399" fill-opacity="0.055"/>
 
-  <!-- Subtle football-pitch tactical geometry -->
-  <g fill="none" stroke="#38BDF8" stroke-opacity="0.13" stroke-width="1">
-    <circle cx="950" cy="160" r="88"/>
-    <circle cx="950" cy="160" r="24"/>
-    <line x1="950" y1="36" x2="950" y2="284"/>
-    <path d="M 1110 104 A 56 56 0 0 0 1110 216"/>
-    <rect x="1096" y="72" width="104" height="176" rx="4" stroke-opacity="0.10"/>
-  </g>
-  <circle cx="950" cy="160" r="4" fill="#FFD43B" opacity="0.85">
-    <animate attributeName="opacity" values="0.85;0.25;0.85" dur="2.6s" repeatCount="indefinite"/>
-  </circle>
+    <!-- Vertical Cyberpunk Scanline Sweep -->
+    <rect x="0" y="-70" width="1200" height="68" fill="url(#ab-scan)">
+      <animate attributeName="y" values="-70;360" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
 
-  <!-- Minimal code nodes -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8" opacity="0.58">
-    <text x="868" y="76">~/ehmahi9 · season 2027</text>
-    <text x="868" y="246" fill="#60A5FA">stack: Next.js · FastAPI · Rust</text>
-    <text x="868" y="266" fill="#FB7185">motto: més que un club</text>
-  </g>
+    <!-- Floating Ambient Particles -->
+    <g fill="#5EEAD4">
+      <circle cx="520" cy="300" r="1.6" opacity="0.5">
+        <animate attributeName="cy" values="330;20" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="260" r="1.3" opacity="0.4">
+        <animate attributeName="cy" values="330;35" dur="10.5s" begin="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.65;0" dur="10.5s" begin="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="310" r="1.9" fill="#34D399" opacity="0.4">
+        <animate attributeName="cy" values="340;10" dur="9.2s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0" dur="9.2s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1115" cy="280" r="1.4" opacity="0.5">
+        <animate attributeName="cy" values="320;40" dur="7.6s" begin="3.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="7.6s" begin="3.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
 
-  <!-- Status Pill -->
-  <g transform="translate(68, 52)">
-    <rect width="268" height="30" rx="15" fill="url(#pillGlow)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="18" cy="15" r="4.5" fill="#34D399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="32" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#E2E8F0" letter-spacing="0.8">
-      SHIPPING IN 2027 · BANGLADESH
+    <!-- Top & Bottom Rails + Racing Energy Pulses -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#ab-rail)"/>
+    <rect x="0" y="337" width="1200" height="3" fill="url(#ab-rail)"/>
+    <rect x="-240" y="0" width="240" height="3.5" fill="url(#ab-pulse)" filter="url(#ab-glow)">
+      <animate attributeName="x" values="-240;1260" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1200" y="336.5" width="240" height="3.5" fill="url(#ab-pulse)" filter="url(#ab-glow)">
+      <animate attributeName="x" values="1200;-260" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Cyberpunk HUD Corner Brackets -->
+    <g stroke="#34D399" stroke-width="2" fill="none" stroke-opacity="0.7">
+      <path d="M 22 44 L 22 22 L 44 22"/>
+      <path d="M 1178 44 L 1178 22 L 1156 22"/>
+      <path d="M 22 296 L 22 318 L 44 318"/>
+      <path d="M 1178 296 L 1178 318 L 1156 318"/>
+    </g>
+
+    <!-- Right-side Animated Cyber Radar & Pitch Blueprint -->
+    <g transform="translate(945, 170)">
+      <!-- Outer static ring -->
+      <circle r="118" fill="none" stroke="#2DD4BF" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Rotating dashed tactical ring -->
+      <circle r="98" fill="none" stroke="#34D399" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="10 14 2 14">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Counter-rotating inner ring -->
+      <circle r="70" fill="none" stroke="#99F6E4" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 8">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="44" fill="none" stroke="#34D399" stroke-opacity="0.3" stroke-width="1"/>
+
+      <!-- Sweeping Radar Scanner Cone -->
+      <g>
+        <path d="M 0 0 L 0 -116 A 116 116 0 0 1 82 -82 Z" fill="url(#ab-radar)"/>
+        <line x1="0" y1="0" x2="0" y2="-116" stroke="#5EEAD4" stroke-width="1.2" stroke-opacity="0.65"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Crosshair axes -->
+      <line x1="-145" y1="0" x2="145" y2="0" stroke="#5EEAD4" stroke-opacity="0.14" stroke-width="1"/>
+      <line x1="0" y1="-130" x2="0" y2="130" stroke="#5EEAD4" stroke-opacity="0.14" stroke-width="1"/>
+
+      <!-- Constellation Passing Paths -->
+      <path id="ab-pass" d="M -62 -58 L 0 0 L 58 -42 L 48 70 L -78 36 Z" fill="none" stroke="#5EEAD4" stroke-opacity="0.26" stroke-width="1.1"/>
+      <!-- Racing Data Packet along Constellation -->
+      <circle r="3.4" fill="#FFFFFF" filter="url(#ab-glow)">
+        <animateMotion dur="4.5s" repeatCount="indefinite" path="M -62 -58 L 0 0 L 58 -42 L 48 70 L -78 36 Z"/>
+      </circle>
+      <circle r="2.6" fill="#34D399" filter="url(#ab-glow)">
+        <animateMotion dur="4.5s" begin="2.25s" repeatCount="indefinite" path="M -62 -58 L 0 0 L 58 -42 L 48 70 L -78 36 Z"/>
+      </circle>
+
+      <!-- Glowing Center Spot -->
+      <circle r="24" fill="url(#ab-orb)"/>
+      <circle r="5" fill="#CCFBF1" filter="url(#ab-glow)"/>
+      <circle r="10" fill="none" stroke="#5EEAD4" stroke-opacity="0.6" stroke-width="1.2">
+        <animate attributeName="r" values="8;30;8" dur="3.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0;0.8" dur="3.0s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Nodes -->
+      <circle cx="-62" cy="-58" r="3.4" fill="#34D399"/>
+      <circle cx="58" cy="-42" r="3" fill="#99F6E4"/>
+      <circle cx="48" cy="70" r="3.4" fill="#2DD4BF"/>
+      <circle cx="-78" cy="36" r="2.8" fill="#5EEAD4"/>
+
+      <!-- Tiny HUD readout next to radar -->
+      <text x="86" y="-92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#5EEAD4" fill-opacity="0.72">SYS.ONLINE</text>
+      <text x="-132" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#34D399" fill-opacity="0.68">23.81N 90.41E</text>
+    </g>
+
+    <!-- Status Eyebrow Pill -->
+    <g transform="translate(68, 52)">
+      <rect width="290" height="30" rx="15" fill="#0D2621" stroke="#2DD4BF" stroke-opacity="0.58" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#34D399" filter="url(#ab-glow)">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="33" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="600" fill="#CCFBF1" letter-spacing="0.9">
+        BANGLADESH · SHIPPING 2027
+      </text>
+    </g>
+
+    <!-- Animated Shimmer Hero Wordmark -->
+    <text x="68" y="156" font-family="'Segoe UI', Inter, -apple-system, Arial, sans-serif" font-size="60" font-weight="800" fill="url(#ab-name)" letter-spacing="-1.2">
+      Ebnul Hasan Mahi
     </text>
+
+    <!-- Dual Animated Underline Bar -->
+    <rect x="68" y="174" width="320" height="3.5" rx="1.75" fill="#34D399"/>
+    <rect x="396" y="174" width="44" height="3.5" rx="1.75" fill="#99F6E4">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="68" y="174" width="76" height="3.5" rx="1.75" fill="#FFFFFF" opacity="0.85">
+      <animate attributeName="x" values="68;312;68" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="68" y="216" font-family="'Segoe UI', Inter, -apple-system, Arial, sans-serif" font-size="22" font-weight="600" fill="#E2E8F0">
+      Full-Stack &amp; AI Systems Engineer
+      <tspan fill="#2DD4BF">  ·  </tspan>
+      Product Builder
+    </text>
+
+    <!-- Stack line -->
+    <text x="68" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94A3B8">
+      Next.js 15  ·  TypeScript  ·  FastAPI  ·  PostgreSQL  ·  Tauri / Rust  ·  DIU SWE (3.67)
+    </text>
+
+    <!-- Minimal Floating Badge Tags -->
+    <g transform="translate(68, 276)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">
+      <rect width="118" height="26" rx="6" fill="#0D2621" stroke="#34D399" stroke-opacity="0.45"/>
+      <text x="59" y="17" text-anchor="middle" fill="#6EE7B7">12+ LIVE APPS</text>
+
+      <rect x="128" width="136" height="26" rx="6" fill="#0D2621" stroke="#2DD4BF" stroke-opacity="0.45"/>
+      <text x="196" y="17" text-anchor="middle" fill="#99F6E4">828 CONTRIBS '26</text>
+
+      <rect x="274" width="138" height="26" rx="6" fill="#0A2E2C" stroke="#5EEAD4" stroke-opacity="0.58"/>
+      <text x="343" y="17" text-anchor="middle" fill="#CCFBF1">DAILY COMMIT '27</text>
+    </g>
+
+    <!-- Terminal handle + blinking cursor -->
+    <text x="1126" y="308" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" fill="#99F6E4" fill-opacity="0.72">
+      @EHMahi9 · ebnulhasanmahi.me
+    </text>
+    <rect x="1132" y="298" width="6.5" height="12" rx="1" fill="#34D399">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
   </g>
-
-  <!-- Hero Title -->
-  <text x="68" y="148" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#F8FAFC" letter-spacing="-1">
-    Ebnul Hasan Mahi
-  </text>
-
-  <!-- Accent underline -->
-  <rect x="68" y="164" width="380" height="3" rx="1.5" fill="url(#accent)"/>
-
-  <!-- Role Tagline -->
-  <text x="68" y="204" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#CBD5E1">
-    Full-Stack &amp; AI Systems Engineer
-    <tspan fill="#38BDF8">  ·  </tspan>
-    Product Builder
-  </text>
-
-  <!-- Compact metadata line -->
-  <text x="68" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94A3B8">
-    DIU Software Engineering (3.67)  •  Next.js 15 · TypeScript · FastAPI · PostgreSQL · Tauri/Rust
-  </text>
-
-  <!-- Blaugrana + Solar signature bar -->
-  <g transform="translate(68, 264)">
-    <rect x="0" y="0" width="34" height="4" rx="2" fill="#164BE8"/>
-    <rect x="42" y="0" width="34" height="4" rx="2" fill="#E53935"/>
-    <rect x="84" y="0" width="22" height="4" rx="2" fill="#FFD43B"/>
-    <rect x="114" y="0" width="34" height="4" rx="2" fill="#164BE8"/>
-    <rect x="156" y="0" width="34" height="4" rx="2" fill="#E53935"/>
-  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.5" fill="none" stroke="#2DD4BF" stroke-opacity="0.32" stroke-width="1"/>
 </svg>

@@ -1,12 +1,16 @@
 <div align="center">
   <img src="./banner/github_banner.svg" alt="Ebnul Hasan Mahi — Full-Stack & AI Systems Engineer" width="100%" />
 
-  <br/><br/>
+  <br/>
 
-  <a href="https://www.ebnulhasanmahi.me"><img src="https://img.shields.io/badge/Portfolio-ebnulhasanmahi.me-164BE8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ebnul-hasan-mahi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ebnulhasanmahi001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-E53935?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.ebnulhasanmahi.me/assets/documents/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-08162E?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFD43B" alt="Resume PDF" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=760&lines=%3E+Shipping+production+software+every+day+in+2027;%3E+Next.js+15+%C2%B7+TypeScript+%C2%B7+FastAPI+%C2%B7+Tauri%2FRust;%3E+Energy+SaaS+%C2%B7+Clinical+RAG+%C2%B7+B2B+Workflows;%3E+M%C3%A9s+que+un+club+%E2%80%94+Code+%C2%B7+Football+%C2%B7+Faith" alt="Dynamic Terminal Intro" /></a>
+
+  <br/>
+
+  <a href="https://www.ebnulhasanmahi.me"><img src="https://img.shields.io/badge/Portfolio-ebnulhasanmahi.me-14B8A6?style=for-the-badge&logo=vercel&logoColor=04110B" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ebnul-hasan-mahi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-34D399?style=for-the-badge&logo=linkedin&logoColor=04110B" alt="LinkedIn" /></a>
+  <a href="mailto:ebnulhasanmahi001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0D2621?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Email" /></a>
+  <a href="https://www.ebnulhasanmahi.me/assets/documents/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-050E0C?style=for-the-badge&logo=adobeacrobatreader&logoColor=34D399" alt="Resume PDF" /></a>
 
   <br/><br/>
 
@@ -79,7 +83,7 @@ Software Engineering undergraduate at **Daffodil International University** (`CG
 ## Activity & Momentum
 
 <div align="center">
-  <img width="62%" src="https://streak-stats.demolab.com/?user=EHMahi9&background=08162E&stroke=1E3A5F&ring=164BE8&fire=E53935&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&border=1E3A5F" alt="EHMahi9 GitHub Streak" />
+  <img width="62%" src="https://streak-stats.demolab.com/?user=EHMahi9&background=050E0C&stroke=134E4A&ring=2DD4BF&fire=34D399&currStreakNum=F8FAFC&sideNums=CCFBF1&currStreakLabel=5EEAD4&sideLabels=94A3B8&dates=94A3B8&border=134E4A" alt="EHMahi9 GitHub Streak" />
 </div>
 
 <br/>
@@ -112,7 +116,7 @@ Software Engineering undergraduate at **Daffodil International University** (`CG
 </td>
 <td width="48%" align="center">
 
-<img src="./assets/football-motion.svg" alt="Football Motion" width="260"/>
+<img src="./assets/football-motion.svg" alt="Animated Jade Football" width="320"/>
 
 <br/>
 
@@ -125,11 +129,11 @@ Software Engineering undergraduate at **Daffodil International University** (`CG
 <br/>
 
 <div align="center">
-  <img src="./assets/quran-reflection.svg" alt="Surah Ash-Sharh 94:5-6 — For indeed, with hardship comes ease." width="580"/>
+  <img src="./assets/quran-reflection.svg" alt="Surah Ash-Sharh 94:5-6 — For indeed, with hardship comes ease." width="600"/>
   <br/><br/>
-  <img src="./assets/career-pipeline.svg" alt="Code → Build → Learn → Improve → Repeat" width="680"/>
+  <img src="./assets/career-pipeline.svg" alt="Code → Build → Verify → Ship → Repeat" width="760"/>
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=EHMahi9&label=Profile%20Views&color=164BE8&style=for-the-badge&labelColor=08162E" alt="EHMahi9 Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=EHMahi9&label=Profile%20Views&color=14B8A6&style=for-the-badge&labelColor=050E0C" alt="EHMahi9 Profile Views" />
   <br/><br/>
   <sub><b>Updated January 2027</b> · Built with discipline, faith, and daily commits. <b>Més que un club.</b></sub>
 </div>
