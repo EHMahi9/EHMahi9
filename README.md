@@ -3,7 +3,7 @@
 
   <br/>
 
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=760&lines=%3E+Shipping+production+software+every+day+in+2027;%3E+Next.js+15+%C2%B7+TypeScript+%C2%B7+FastAPI+%C2%B7+Tauri%2FRust;%3E+Energy+SaaS+%C2%B7+Clinical+RAG+%C2%B7+B2B+Workflows;%3E+M%C3%A9s+que+un+club+%E2%80%94+Code+%C2%B7+Football+%C2%B7+Faith" alt="Dynamic Terminal Intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=760&lines=%3E+Shipping+production+software+every+day+in+2027;%3E+Next.js+15+%C2%B7+TypeScript+%C2%B7+FastAPI+%C2%B7+Tauri%2FRust;%3E+Energy+SaaS+%C2%B7+Clinical+RAG+%C2%B7+B2B+Workflows;%3E+Code+%C2%B7+Football+%C2%B7+Faith" alt="Dynamic Terminal Intro" /></a>
 
   <br/>
 
@@ -124,5 +124,5 @@
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=EHMahi9&label=Profile%20Views&color=14B8A6&style=for-the-badge&labelColor=050E0C" alt="EHMahi9 Profile Views" />
   <br/><br/>
-  <sub><b>Season 2027</b> · Software Engineering, DIU · Built with discipline, faith, and daily commits. <b>Més que un club.</b></sub>
+  <sub><b>Season 2027</b> · Software Engineering, DIU · Built with discipline, faith, and daily commits.</sub>
 </div>

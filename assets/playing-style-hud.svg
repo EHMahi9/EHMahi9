@@ -15,7 +15,6 @@
   <g clip-path="url(#ps-clip)">
     <rect width="1200" height="260" fill="url(#ps-bg)"/>
     <text x="34" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#5EEAD4" letter-spacing="2">03 // ENGINEERING × FOOTBALL DNA</text>
-    <text x="1166" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#99F6E4">MÉS QUE UN CLUB</text>
 
     <!-- 6 Paired Tactical Mapping Rows -->
     <g font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13.5" font-weight="600">
