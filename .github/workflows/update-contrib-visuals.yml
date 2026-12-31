@@ -1,0 +1,39 @@
+name: Update Contribution Visuals
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live Skyline & Pitch SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_PROFILE_USER: EHMahi9
+        run: python3 scripts/generate_contrib_visuals.py
+
+      - name: Commit updated visuals if changed
+        run: |
+          if git diff --quiet assets/contribution-skyline.svg assets/contribution-pitch.svg; then
+            echo "No changes to contribution visuals."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-skyline.svg assets/contribution-pitch.svg
+          git commit -m "chore(profile): auto-refresh live skyline & pitch contribution visuals"
+          git push

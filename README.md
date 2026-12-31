@@ -99,22 +99,20 @@ Software Engineering undergraduate at **Daffodil International University** buil
 ## Activity & Momentum
 
 <div align="center">
+  <img width="100%" src="./assets/contribution-skyline.svg" alt="3D Isometric Cyber-City Contribution Skyline — Live 53 Weeks" />
+  <br/><br/>
   <img width="62%" src="https://streak-stats.demolab.com/?user=EHMahi9&background=050E0C&stroke=134E4A&ring=2DD4BF&fire=34D399&currStreakNum=F8FAFC&sideNums=CCFBF1&currStreakLabel=5EEAD4&sideLabels=94A3B8&dates=94A3B8&border=134E4A" alt="EHMahi9 GitHub Streak" />
 </div>
 
 <br/>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/EHMahi9/EHMahi9/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+## Beyond the Code — Playing Style
+
+<div align="center">
+  <img width="100%" src="./assets/contribution-pitch.svg" alt="Tactical Football Pitch Heatmap & Passing Network — Live GitHub Contributions" />
+</div>
 
 <br/>
-
-## Beyond the Code — Playing Style
 
 <table>
 <tr>
